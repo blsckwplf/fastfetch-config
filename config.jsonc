@@ -1,0 +1,63 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "file",
+    "source": "/home/matias/.config/fastfetch/ascii-haunter.txt",
+    "color": {
+      "1": "#E0E0E0",
+      "2": "#808080",
+      "3": "#999999",
+      "4": "#707070",
+      "5": "#BDBDBD",
+      "6": "#9E9E9E",
+      "7": "#757575",
+      "8": "#7E7E7E",
+      "9": "#9FA4A3"
+    },
+    "padding": {
+      "top": 1,
+      "right": 3
+    }
+  },
+  "display": {
+    "separator": " "
+  },
+  "modules": [
+    "break",
+    {
+      "type": "title",
+      "color": {
+        "user": "#7D7D7D",
+        "at": "#312E2E",
+        "host": "#CCCCCC"
+      }
+    },
+    "break",
+    {
+      "type": "os",
+      "keyColor": "#4B6387"
+    },
+    {
+      "type": "kernel",
+      "keyColor": "#BDC4D4"
+    },
+    {
+      "type": "uptime",
+      "keyColor": "#52677D"
+    },
+    {
+      "type": "cpu",
+      "keyColor": "#83A2CD"
+    },
+    {
+      "type": "memory",
+      "keyColor": "#A3C5F1",
+      "format": "{used} / {total} ({percentage})"
+    },
+    "break",
+    {
+      "type": "colors",
+      "symbol": "circle"
+    }
+  ]
+}
