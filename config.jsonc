@@ -1,63 +1,68 @@
 {
-  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
-  "logo": {
-    "type": "file",
-    "source": "/home/usr/.config/fastfetch/ascii.txt",
-    "color": {
-      "1": "#E0E0E0",
-      "2": "#808080",
-      "3": "#999999",
-      "4": "#707070",
-      "5": "#BDBDBD",
-      "6": "#9E9E9E",
-      "7": "#757575",
-      "8": "#7E7E7E",
-      "9": "#9FA4A3"
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+    "logo": {
+        "source": "/home/usr/.config/fastfetch/wolf-ascii.txt",
+        "padding": {
+            "top": 2,
+            "right": 6
+        }
     },
-    "padding": {
-      "top": 1,
-      "right": 3
-    }
-  },
-  "display": {
-    "separator": " "
-  },
-  "modules": [
-    "break",
-    {
-      "type": "title",
-      "color": {
-        "user": "#7D7D7D",
-        "at": "#312E2E",
-        "host": "#CCCCCC"
-      }
+    "display": {
+        "separator": " 𖤍  "
     },
-    "break",
-    {
-      "type": "os",
-      "keyColor": "#4B6387"
-    },
-    {
-      "type": "kernel",
-      "keyColor": "#BDC4D4"
-    },
-    {
-      "type": "uptime",
-      "keyColor": "#52677D"
-    },
-    {
-      "type": "cpu",
-      "keyColor": "#83A2CD"
-    },
-    {
-      "type": "memory",
-      "keyColor": "#A3C5F1",
-      "format": "{used} / {total} ({percentage})"
-    },
-    "break",
-    {
-      "type": "colors",
-      "symbol": "circle"
-    }
-  ]
+    "modules": [
+	"break",
+	"break",
+        {
+            "type": "os",
+            "key": "distribution   ",
+            "keyColor": "33",
+        },
+        {
+            "type": "command",
+            "key": "system age     ",
+            "keyColor": "33",
+            "text": "echo $(( ($(date +%s) - $(stat -c %W /)) / 86400 )) days"
+        },
+        {
+            "type": "uptime",
+            "key": "up time        ",
+            "keyColor": "33",
+        },
+        {
+            "type": "kernel",
+            "key": "linux kernel   ",
+            "keyColor": "33",
+        },
+        {
+            "type": "packages",
+            "format": "{} (apt)",
+            "key": "packages       ",
+            "keyColor": "33",  
+        },
+        {
+            "type": "shell",
+            "key": "shell          ",
+            "keyColor": "33", 
+        },
+        {
+            "type": "terminal",
+            "key": "terminal       ",
+            "keyColor": "33", 
+        },
+        {
+            "type": "wm",
+            "format": "{} ({3})",
+            "key": "window manager ",
+            "keyColor": "33", 
+        },
+        "break",
+        {
+            "type": "colors",
+            "symbol": "circle",
+        },
+
+        "break",
+        "break",
+    ]
 }
